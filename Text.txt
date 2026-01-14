@@ -1,0 +1,16 @@
+==> next module 2 ==>
+
+Create a prisma server : prisma, express, corse . setup prisma server =>
+and make Model post or comment.
+
+==> next module 2 ==>
+Authentication : Better Auth setup, Sing in or Sing up. make user model and set role.
+Verification : Node mailer in your user email verification.
+Middleware setup and cors
+
+==> next module 3==>
+get All post and, > search post => title, content, array, multi array. and Filtering
+
+==> next module 4==>
+create admin section and admin emailVerify true.
+Offset Pagination And CursorBased Pagination.
